@@ -1,0 +1,7 @@
+{
+  "name": "Copy of OmniAI - Unified AI Aggregator",
+  "description": "A high-performance AI aggregator platform that compares and synthesizes responses from ChatGPT, Claude, Gemini, and Grok in one unified interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
